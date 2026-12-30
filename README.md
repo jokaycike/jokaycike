@@ -207,10 +207,10 @@ Entre os conteúdos explorados estão desenvolvimento de APIs REST, operações 
 
 ## 🎮 Minha jornada no GitHub
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph.svg">
+  <img width="100%" alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph.svg">
 </picture>
 
 <div align="center">
