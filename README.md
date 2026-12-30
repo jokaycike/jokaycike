@@ -2,7 +2,7 @@
 <!-- BANNER SUPERIOR -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:102C44,100:554080&height=220&section=header&text=Joana%20Luiza%20Silva&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20Web%20Development&descSize=18&descAlignY=57" alt="Joana Luiza Silva" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2410C,100:FF9800&height=220&section=header&text=Joana%20Luiza%20Silva&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Developer%20%7C%20Web%20Development&descSize=18&descAlignY=57" alt="Joana Luiza Silva" />
 </div>
 
 <!-- APRESENTAÇÃO -->
@@ -226,5 +226,5 @@ Entre os conteúdos explorados estão desenvolvimento de APIs REST, operações 
 <!-- BANNER INFERIOR -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:102C44,100:554080&height=120&section=footer" alt="Rodapé" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C2410C,100:FF9800&height=120&section=footer" alt="Rodapé" />
 </div>
