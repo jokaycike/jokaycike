@@ -208,9 +208,9 @@ Entre os conteúdos explorados estão desenvolvimento de APIs REST, operações 
 ## 🎮 Minha jornada no GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph.svg">
-  <img width="100%" alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/bomberman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jokaycike/jokaycike/output/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jokaycike/jokaycike/output/bomberman-contribution-graph.svg">
+  <img width="100%" alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/jokaycike/jokaycike/output/bomberman-contribution-graph.svg">
 </picture>
 
 <div align="center">
